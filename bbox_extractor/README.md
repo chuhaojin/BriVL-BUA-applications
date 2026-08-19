@@ -52,7 +52,7 @@ Choose from this table to install [v0.3 (Nov 2020)](https://github.com/facebookr
 *Anaconda is recommended.*
 
 ## Download Model
-Put the pre-trained model in ./weights. You can download the pre-trained object detection model from [here](https://drive.google.com/file/d/1oquCwDEvuJPeU7pyPg-Yudj5-8ZxtG0W/view?usp=sharing).
+Put the pre-trained model in ./weights. You can download the pre-trained object detection model from [here](https://drive.google.com/file/d/1D5JmZ4YQV6jvzVxGZ9zGZ9zGZ9zGZ9z/view?usp=sharing).
 ## Test BUA tool
 
 Test image has been saved in ./test_data, Test BUA tool with following command:
